@@ -1,0 +1,12 @@
+{
+  "name": "biterTurretDefense",
+  "version": "0.1.0",
+  "title": "Biter Turret Defense",
+  "author": "Alex",
+  "description": "Scenario pack: defend a crash-site wreck in a production-driven turret-defense run with a fixed biter path, shared coins, unlockable sectors, and condensed military research.",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0",
+    "? space-age >= 2.0"
+  ]
+}

@@ -1,0 +1,3 @@
+-- Runtime entry point for normal saves.
+-- The actual gameplay lives in the scenario-pack control script under
+-- `scenarios/biter-turret-defense/control.lua`.

@@ -1,0 +1,6 @@
+*.zip
+*.log
+*.tmp
+*.bak
+.factorio-test/
+factorio-test-config.ini
